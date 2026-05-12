@@ -1,0 +1,20 @@
+# Editor / IDE
+.vs/
+.idea/
+*.user
+*.suo
+*.csproj
+*.sln
+*.userprefs
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts (none expected, this is a showcase repo)
+bin/
+obj/
+
+# Unity meta files are intentionally not included here.
+# This repo is a code showcase, not a buildable Unity project.
